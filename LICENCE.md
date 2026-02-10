@@ -1,8 +1,8 @@
 Furry Public Licence v1.0   
   
   
-  
-YOURNAME ^ 2026   
+ 
+YOURNAME 2026 // put your name here, change the "YOURNAME" to your name
 Furry Public Licence is a "LICENCE" for open source made for open source projects and safe the authors from stell the project name   
   
 # Conditions to follow  
